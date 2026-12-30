@@ -1,0 +1,10 @@
+{
+  "description": "opentelemetry-operator Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "opentelemetry-operator",
+    "repo": "https://open-telemetry.github.io/opentelemetry-helm-charts",
+    "versionLimit": 4
+  }
+}
